@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ thống Quản lý Sinh viên</title>
+    
+    <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">HUST PORTAL</div>
+        <nav class="main-nav">
+            </nav>
+    </header>
+
+    <main class="main-content">
+        </main>
+    
+    <div id="logout-confirm">
+        <p>Xác nhận đăng xuất?</p>
+        <div class="actions">
+            <button class="btn btn-outline" onclick="toggleLogoutConfirm(false)">Quay lại</button>
+            <button class="btn btn-danger" onclick="logout()">Đăng xuất</button>
+        </div>
+    </div>
+    
+    <div id="global-banner" class="banner"></div>
+
+    <div id="admin-modal" class="modal-overlay">
+        <div class="modal-content" id="admin-modal-content">
+            </div>
+    </div>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
